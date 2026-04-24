@@ -18,7 +18,7 @@ st.set_page_config(
 def get_openai_client():
     """Initialize and cache the OpenAI client"""
     client = OpenAI(
-        api_key="Paste key directly",  # Paste key directly
+        api_key="api",  # Paste key directly
         base_url="https://openrouter.ai/api/v1"
     )
     return client
